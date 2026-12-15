@@ -25,15 +25,8 @@ const newspapers = {
       id: "as-4",
       name: "দৈনিক জনমভূমি",
       about: "Dainik Janambhumi",
-      url: "https://dainikjanambhumi.co.in",
+      url: "https://s2.dainikjanambhumi.co.in/category/1/daily/",
       img: "/assets/dajanambhumi.webp",
-    },
-    {
-      id: "as-5",
-      name: "গণ অধিকাৰ",
-      about: "Gana Adhikar",
-      url: "https://epaper.ganaadhikar.com/",
-      img: "/assets/gaadhikar.webp",
     },
     {
       id: "as-6",
@@ -50,11 +43,25 @@ const newspapers = {
       img: "/assets/dainikagradoot-logo.png",
     },
     {
+      id: "as-5",
+      name: "অসমীয়া প্ৰতিদিন",
+      about: "Asomiya Pratidin",
+      url: "https://epaper.asomiyapratidin.in/",
+      img: "/assets/as-pratidin.webp",
+    },
+    {
       id: "as-8",
       name: "দৈনিক অসম",
       about: "Dainik Asam",
       url: "https://dainikasam.in/",
       img: "/assets/dainikasam.webp",
+    },
+    {
+      id: "as-5",
+      name: "গণ অধিকাৰ",
+      about: "Gana Adhikar",
+      url: "https://epaper.ganaadhikar.com/",
+      img: "/assets/gaadhikar.webp",
     },
     {
       id: "as-9",

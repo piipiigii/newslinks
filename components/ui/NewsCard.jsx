@@ -42,7 +42,7 @@ export const NewsCard = ({ newspaper }) => {
         {/* Improved Lower Section */}
         <div className="p-5 flex flex-col justify-between bg-white dark:bg-zinc-900/40 relative">
           <div className="space-y-1">
-            <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 leading-tight group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-1">
+            <h3 className="py-1 text-lg font-bold text-zinc-900 dark:text-zinc-100 leading-tight group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-1">
               {newspaper.name}
             </h3>
             <p className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
